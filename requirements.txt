@@ -1,0 +1,5 @@
+face_recognition
+numpy
+opencv-python
+cmake
+setuptools==80.9.0
